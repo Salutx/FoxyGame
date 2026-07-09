@@ -1,0 +1,1066 @@
+fileFormatVersion: 2
+guid: 435c14f4679541844afb0dade83da98e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2070130158054622185
+    second: FoxySpritesheet_0
+  - first:
+      213: -6152915654646211589
+    second: FoxySpritesheet_1
+  - first:
+      213: 2620829062781730978
+    second: FoxySpritesheet_2
+  - first:
+      213: -2512569268996312261
+    second: FoxySpritesheet_3
+  - first:
+      213: 2538000794555208824
+    second: FoxySpritesheet_4
+  - first:
+      213: 6637151469720920522
+    second: FoxySpritesheet_5
+  - first:
+      213: 2339608950057936702
+    second: FoxySpritesheet_6
+  - first:
+      213: -1710603584264479315
+    second: FoxySpritesheet_7
+  - first:
+      213: -4997322757031427339
+    second: FoxySpritesheet_8
+  - first:
+      213: 8928352303883249200
+    second: FoxySpritesheet_9
+  - first:
+      213: 1468762611553075848
+    second: FoxySpritesheet_10
+  - first:
+      213: -8743133301532436468
+    second: FoxySpritesheet_11
+  - first:
+      213: 4673454155462400286
+    second: FoxySpritesheet_12
+  - first:
+      213: -2940440389740973479
+    second: FoxySpritesheet_13
+  - first:
+      213: -8121168267484602269
+    second: FoxySpritesheet_14
+  - first:
+      213: -8383933740848275908
+    second: FoxySpritesheet_15
+  - first:
+      213: -6114562503271671846
+    second: FoxySpritesheet_16
+  - first:
+      213: -6512274198070142110
+    second: FoxySpritesheet_17
+  - first:
+      213: 1079447554418790810
+    second: FoxySpritesheet_18
+  - first:
+      213: -8253274761200713555
+    second: FoxySpritesheet_19
+  - first:
+      213: -1254159134274847662
+    second: FoxySpritesheet_20
+  - first:
+      213: -5295446225872630372
+    second: FoxySpritesheet_21
+  - first:
+      213: -2123568852003554859
+    second: FoxySpritesheet_22
+  - first:
+      213: -3936829151887871712
+    second: FoxySpritesheet_23
+  - first:
+      213: 6874042643859527911
+    second: FoxySpritesheet_24
+  - first:
+      213: -7281042785433959063
+    second: FoxySpritesheet_25
+  - first:
+      213: 3151590494297866912
+    second: FoxySpritesheet_26
+  - first:
+      213: 4072634062367381577
+    second: FoxySpritesheet_27
+  - first:
+      213: 3233241312459898501
+    second: FoxySpritesheet_28
+  - first:
+      213: -5316652133529650426
+    second: FoxySpritesheet_29
+  - first:
+      213: 865297566047268792
+    second: FoxySpritesheet_30
+  - first:
+      213: -5528687320770577813
+    second: FoxySpritesheet_31
+  - first:
+      213: -4976330522336236269
+    second: FoxySpritesheet_32
+  - first:
+      213: 2585352042731443148
+    second: FoxySpritesheet_33
+  - first:
+      213: 4998846255204678976
+    second: FoxySpritesheet_34
+  - first:
+      213: -4164189131827760587
+    second: FoxySpritesheet_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FoxySpritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 351
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71cb45ad69b6543e0800000000000000
+      internalID: -2070130158054622185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 351
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfb5fd7cfc37c9aa0800000000000000
+      internalID: -6152915654646211589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 351
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a00028952e0f5420800000000000000
+      internalID: 2620829062781730978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 351
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3379efdf8f812dd0800000000000000
+      internalID: -2512569268996312261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 319
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8745f17964ac83320800000000000000
+      internalID: 2538000794555208824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 320
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac16d29b816eb1c50800000000000000
+      internalID: 6637151469720920522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 319
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e37278db1f5f77020800000000000000
+      internalID: 2339608950057936702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 319
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dadd7607a17b248e0800000000000000
+      internalID: -1710603584264479315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 320
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f28a2fed61f5aab0800000000000000
+      internalID: -4997322757031427339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 319
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 036608ead11e7eb70800000000000000
+      internalID: 8928352303883249200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 289
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8820ff830d7126410800000000000000
+      internalID: 1468762611553075848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 288
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c08554ad5962aa680800000000000000
+      internalID: -8743133301532436468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 289
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e19d86a1bc17bd040800000000000000
+      internalID: 4673454155462400286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 288
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952374e6b057137d0800000000000000
+      internalID: -2940440389740973479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 255
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 360e76f0d70db4f80800000000000000
+      internalID: -8121168267484602269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 255
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e9354cea846ab80800000000000000
+      internalID: -8383933740848275908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_16
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 255
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad79193bcc5b42ba0800000000000000
+      internalID: -6114562503271671846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_17
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 224
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b5610de11cf95a0800000000000000
+      internalID: -6512274198070142110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_18
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 224
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91dbc2e4d7fafe00800000000000000
+      internalID: 1079447554418790810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_19
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 193
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da04fe8155a767d80800000000000000
+      internalID: -8253274761200713555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_20
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 194
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c7cb589e4589ee0800000000000000
+      internalID: -1254159134274847662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_21
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 161
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9dcdabc6bbc286b0800000000000000
+      internalID: -5295446225872630372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_22
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 161
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d97e3851619782e0800000000000000
+      internalID: -2123568852003554859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_23
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 128
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021325c9eb29d59c0800000000000000
+      internalID: -3936829151887871712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_24
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 95
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e852264d51856f50800000000000000
+      internalID: 6874042643859527911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_25
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 95
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 965c9cbc92a84fa90800000000000000
+      internalID: -7281042785433959063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_26
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 95
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a24f125bd2bcbb20800000000000000
+      internalID: 3151590494297866912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_27
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 95
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 948509b1a17e48830800000000000000
+      internalID: 4072634062367381577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_28
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 95
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58e3a4ed7d7cedc20800000000000000
+      internalID: 3233241312459898501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_29
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 95
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60b74aaad057736b0800000000000000
+      internalID: -5316652133529650426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_30
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 63
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bfe1414d87220c00800000000000000
+      internalID: 865297566047268792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_31
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 64
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a734b8c282643b0800000000000000
+      internalID: -5528687320770577813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_32
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 63
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31de63371c580fab0800000000000000
+      internalID: -4976330522336236269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_33
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 64
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc3965e2cf301e320800000000000000
+      internalID: 2585352042731443148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_34
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 31
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d34402f287f5540800000000000000
+      internalID: 4998846255204678976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FoxySpritesheet_35
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 0
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5323dd32c04d536c0800000000000000
+      internalID: -4164189131827760587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FoxySpritesheet_0: -2070130158054622185
+      FoxySpritesheet_1: -6152915654646211589
+      FoxySpritesheet_10: 1468762611553075848
+      FoxySpritesheet_11: -8743133301532436468
+      FoxySpritesheet_12: 4673454155462400286
+      FoxySpritesheet_13: -2940440389740973479
+      FoxySpritesheet_14: -8121168267484602269
+      FoxySpritesheet_15: -8383933740848275908
+      FoxySpritesheet_16: -6114562503271671846
+      FoxySpritesheet_17: -6512274198070142110
+      FoxySpritesheet_18: 1079447554418790810
+      FoxySpritesheet_19: -8253274761200713555
+      FoxySpritesheet_2: 2620829062781730978
+      FoxySpritesheet_20: -1254159134274847662
+      FoxySpritesheet_21: -5295446225872630372
+      FoxySpritesheet_22: -2123568852003554859
+      FoxySpritesheet_23: -3936829151887871712
+      FoxySpritesheet_24: 6874042643859527911
+      FoxySpritesheet_25: -7281042785433959063
+      FoxySpritesheet_26: 3151590494297866912
+      FoxySpritesheet_27: 4072634062367381577
+      FoxySpritesheet_28: 3233241312459898501
+      FoxySpritesheet_29: -5316652133529650426
+      FoxySpritesheet_3: -2512569268996312261
+      FoxySpritesheet_30: 865297566047268792
+      FoxySpritesheet_31: -5528687320770577813
+      FoxySpritesheet_32: -4976330522336236269
+      FoxySpritesheet_33: 2585352042731443148
+      FoxySpritesheet_34: 4998846255204678976
+      FoxySpritesheet_35: -4164189131827760587
+      FoxySpritesheet_4: 2538000794555208824
+      FoxySpritesheet_5: 6637151469720920522
+      FoxySpritesheet_6: 2339608950057936702
+      FoxySpritesheet_7: -1710603584264479315
+      FoxySpritesheet_8: -4997322757031427339
+      FoxySpritesheet_9: 8928352303883249200
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
